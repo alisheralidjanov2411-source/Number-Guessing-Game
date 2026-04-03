@@ -18,3 +18,8 @@ This project was created to practice working with random numbers and control str
 
 ## Author
 Alisher Alidjanov
+
+## Future Improvements
+- Add graphical interface
+- Improve user experience
+- Add more features
